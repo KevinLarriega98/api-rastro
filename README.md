@@ -17,6 +17,10 @@ npm run dev
 
 Edita `.env` con tus credenciales de MongoDB antes de arrancar. La API usa la base de datos `rastro` y escucha en `http://localhost:3000`. Comprueba la conexión en [http://localhost:3000/api/health](http://localhost:3000/api/health).
 
+`CORS_ORIGIN` es la dirección de la web que puede llamar a la API (por defecto, `http://localhost:5173`). `PORT` cambia el puerto (por defecto, `3000`).
+
+Para compilar y arrancar la versión de producción, con las variables de entorno ya definidas, usa `npm run build` y `npm start`.
+
 Los datos de ejemplo se cargan en MongoDB según la entrega de clase. Sin ellos, los listados estarán vacíos y los IDs de las pruebas no existirán.
 
 ## Rutas
